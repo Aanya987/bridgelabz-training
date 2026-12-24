@@ -9,6 +9,7 @@ Daily practice and assignments from the Capgemini training.
 - `feature/*`: topic-wise solutions
 
 ## Daily log
+
 | Date | Branch | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 24-12-2026 | - | Repository created | None |
+| 24-12-2026 | feature/programming-element | Completed 10 Java programming element practice programs | None |
